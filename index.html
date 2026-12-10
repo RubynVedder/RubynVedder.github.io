@@ -1,0 +1,300 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Rubyn AI — Lokale KI &amp; KRITIS-Sicherheitsarchitektur | Rubyn Vedder</title>
+  <meta name="description" content="Rubyn AI by Rubyn Vedder: Lokale KI-Systeme, deterministische KRITIS-Sicherheitswerkzeuge, ScamLight und Open-Source-Software. Die KI schlägt vor, nachvollziehbarer Code entscheidet." />
+  <meta property="og:title" content="Rubyn AI — Lokale KI, die man prüfen kann." />
+  <meta property="og:description" content="Die KI schlägt vor, nachvollziehbarer Code entscheidet. Erklärvideos, Open-Source-Repositories und Werkzeuge von Rubyn Vedder." />
+  <meta property="og:image" content="assets/banner.png" />
+  <link rel="icon" type="image/svg+xml" href="assets/final_chip_ring.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@700;800;900&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600;700&family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="cyber-grid-bg" aria-hidden="true"></div>
+  <canvas id="pulseCanvas" aria-hidden="true"></canvas>
+
+  <!-- Sticky Navigation -->
+  <header class="topbar">
+    <div class="container topbar-inner">
+      <a href="#top" class="brand header-exact-brand" aria-label="RUBYN AI — DETERMINISTIC AI ARCHITECTURE">
+        <div class="header-chip-static">
+          <img src="assets/final_chip_ring.png" alt="" class="header-chip-ring" />
+          <img src="assets/final_chip_core.png" alt="Ai" class="header-chip-core" />
+        </div>
+        <div class="header-wordmark-box" aria-hidden="true">
+          <img src="assets/final_wordmark.png" alt="" class="header-wm-top" />
+          <img src="assets/final_wordmark.png" alt="" class="header-wm-sub" />
+        </div>
+      </a>
+
+      <nav class="nav-links" aria-label="Hauptnavigation">
+        <a href="#banner-showcase" data-i18n="nav_studio">Studio</a>
+        <a href="#architecture" data-i18n="nav_arch">Architektur</a>
+        <a href="#flagships" data-i18n="nav_flagships">Flaggschiffe</a>
+        <a href="#videos" data-i18n="nav_videos">Videos</a>
+        <a href="#repositories" data-i18n="nav_repos">Repositories</a>
+      </nav>
+
+      <div class="topbar-actions">
+        <button type="button" class="cmd-btn" id="openCmdBtn">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg>
+          <span data-i18n="cmd_label">Suche</span>
+          <kbd>Strg K</kbd>
+        </button>
+        <button type="button" class="lang-btn" id="langToggle">DE / EN</button>
+      </div>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- Hero mit voll sichtbarem Kanal-Banner & großem AI-Chip-Centerpiece -->
+    <section class="hero" id="banner-showcase">
+      <div class="container hero-layout">
+        <div class="hero-main">
+          <div class="hero-chip-showcase">
+            <div class="chip-reactor exact-logo-stage" aria-label="Rubyn AI Emblem">
+              <img src="assets/final_chip_ring.png" alt="" class="exact-chip-ring" />
+              <img src="assets/final_chip_core.png" alt="Ai" class="exact-chip-core" />
+            </div>
+            <div class="hero-badge-stack">
+              <div class="pill-badge"><span class="pulse-dot"></span> <span data-i18n="hero_pill_badge">LOKALE KI &bull; DETERMINISTISCHER CODE</span></div>
+              <div class="hero-meta-line">Rubyn Vedder &bull; AI Architect &bull; Germany</div>
+            </div>
+          </div>
+
+          <div class="brand-lockup-hero">
+            <h1 class="sr-only">RUBYN AI — DETERMINISTIC AI ARCHITECTURE</h1>
+            <img src="assets/final_wordmark.png" alt="RUBYN AI — DETERMINISTIC AI ARCHITECTURE" class="exact-wordmark-img" />
+          </div>
+
+          <p class="hero-subtitle" data-i18n="hero_sub">
+            Lokale KI, die man prüfen kann.
+          </p>
+          <p class="hero-lead" data-i18n="hero_manifesto">
+            Die KI schlägt vor, nachvollziehbarer Code entscheidet. Deterministische Werkzeuge für kritische Infrastrukturen, Betriebe und Bürger – offline lauffähig, quelloffen und ohne Cloud-Zwang.
+          </p>
+
+          <div class="hero-buttons">
+            <button type="button" class="btn-main" id="heroPlayLatest">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg>
+              <span data-i18n="cta_latest">Neueste Demo starten</span>
+            </button>
+            <a href="https://www.youtube.com/@rubynvedder" target="_blank" rel="noopener" class="btn-sec">
+              <span>YouTube (@rubynvedder) ↗</span>
+            </a>
+            <a href="https://github.com/RubynVedder" target="_blank" rel="noopener" class="btn-sec">
+              <span>GitHub (12 Repos) ↗</span>
+            </a>
+            <a href="https://www.linkedin.com/in/rubyn-v-442989351" target="_blank" rel="noopener" class="btn-sec">
+              <span>LinkedIn ↗</span>
+            </a>
+          </div>
+
+          <div class="kpi-strip">
+            <div class="kpi-box">
+              <span class="kpi-val" id="statVideos">12</span>
+              <span class="kpi-lbl" data-i18n="m_videos">ERKLÄRVIDEOS</span>
+            </div>
+            <div class="kpi-box">
+              <span class="kpi-val" id="statRepos">12</span>
+              <span class="kpi-lbl" data-i18n="m_repos">OPEN-SOURCE REPOS</span>
+            </div>
+            <div class="kpi-box">
+              <span class="kpi-val" id="statTags">101</span>
+              <span class="kpi-lbl" data-i18n="m_tags">THEMEN &amp; TAGS</span>
+            </div>
+            <div class="kpi-box">
+              <span class="kpi-val kpi-green">100 %</span>
+              <span class="kpi-lbl" data-i18n="m_cloud">OFFLINE PRÜFBAR</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Rechts: Highlight-Video-Deck + Kanal-Banner-Vorschau -->
+        <div class="hero-side">
+          <div class="spotlight-card featured-deck" id="featuredDeck"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Interaktive Architektur-Pipeline -->
+    <section class="section-compact" id="architecture">
+      <div class="container">
+        <div class="spotlight-card arch-panel">
+          <div class="arch-top">
+            <div>
+              <span class="kicker">SECURITY BY DESIGN · DETERMINISTISCHE ARCHITEKTUR</span>
+              <h2 class="arch-heading" data-i18n="arch_title">Wie Rubyn AI Sicherheit erzwingt</h2>
+            </div>
+            <div class="arch-tabs" role="tablist">
+              <button type="button" class="arch-tab active" data-step="0">01 · LLM-Vorschlag</button>
+              <button type="button" class="arch-tab" data-step="1">02 · Hardlimit-Prüfung</button>
+              <button type="button" class="arch-tab" data-step="2">03 · Geprüfte Freigabe</button>
+            </div>
+          </div>
+          <div class="arch-body" id="archStage"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Flaggschiff-Systeme -->
+    <section class="section" id="flagships">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <span class="kicker">KRITIS · VERBRAUCHERSCHUTZ · LOKALE KI</span>
+            <h2 class="section-title" data-i18n="sec_flagships">Flaggschiff-Systeme &amp; Direktzugang</h2>
+          </div>
+          <a href="https://scamlight.de" target="_blank" rel="noopener" class="kicker-link">scamlight.de ↗</a>
+        </div>
+        <div class="bento-grid" id="bentoGrid"></div>
+      </div>
+    </section>
+
+    <!-- Erklärvideos -->
+    <section class="section" id="videos">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <span class="kicker">YOUTUBE · @RUBYNVEDDER · DE / EN</span>
+            <h2 class="section-title">
+              <span data-i18n="sec_videos">Erklärvideos &amp; Live-Simulationen</span>
+              <span class="pill-counter" id="videoCountBadge">12/12</span>
+            </h2>
+          </div>
+          <div class="search-wrap">
+            <input type="search" id="videoSearchInput" placeholder="Videos, Themen oder Projekte filtern…" aria-label="Videos filtern" />
+          </div>
+        </div>
+        <div class="video-grid" id="videoGrid"></div>
+      </div>
+    </section>
+
+    <!-- Repositories -->
+    <section class="section section-alt" id="repositories">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <span class="kicker">GITHUB · OPEN SOURCE · AUDITIERBAR</span>
+            <h2 class="section-title">
+              <span data-i18n="sec_repos">Quellcode &amp; Releases</span>
+              <span class="pill-counter" id="repoCountBadge">12/12</span>
+            </h2>
+          </div>
+          <div class="toolbar-controls">
+            <select id="langFilterSelect" class="cyber-select" aria-label="Sprache filtern">
+              <option value="ALL">Alle Sprachen</option>
+            </select>
+            <select id="repoSortSelect" class="cyber-select" aria-label="Sortierung">
+              <option value="updated">Zuletzt aktualisiert</option>
+              <option value="name">Name (A–Z)</option>
+              <option value="language">Sprache</option>
+            </select>
+          </div>
+        </div>
+        <div class="repo-grid" id="repoGrid"></div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container footer-grid">
+      <div class="footer-left">
+        <div class="footer-exact-logo">
+          <div class="chip-reactor exact-logo-stage footer-logo-stage" aria-label="Rubyn AI Emblem">
+            <img src="assets/final_chip_ring.png" alt="" class="exact-chip-ring" />
+            <img src="assets/final_chip_core.png" alt="Ai" class="exact-chip-core" />
+          </div>
+          <img src="assets/final_wordmark.png" alt="RUBYN AI — DETERMINISTIC AI ARCHITECTURE" class="footer-wordmark-img" />
+        </div>
+        <p class="footer-note">
+          Lokale KI, die man prüfen kann. Die KI schlägt vor, nachvollziehbarer Code entscheidet.
+        </p>
+      </div>
+      <div class="footer-links-group">
+        <div>
+          <h4>Plattformen</h4>
+          <a href="https://www.youtube.com/@rubynvedder" target="_blank" rel="noopener">YouTube (@rubynvedder)</a>
+          <a href="https://github.com/RubynVedder" target="_blank" rel="noopener">GitHub (RubynVedder)</a>
+          <a href="https://www.linkedin.com/in/rubyn-v-442989351" target="_blank" rel="noopener">LinkedIn</a>
+          <a href="https://x.com/RubynVedder" target="_blank" rel="noopener">X (@RubynVedder)</a>
+        </div>
+        <div>
+          <h4>Werkzeuge</h4>
+          <a href="https://scamlight.de" target="_blank" rel="noopener">ScamLight.de</a>
+          <a href="https://rubynvedder.github.io/kritis-crs/" target="_blank" rel="noopener">KRITIS-CRS Simulator</a>
+          <a href="https://github.com/RubynVedder/e-rechnung-1klick/releases/latest" target="_blank" rel="noopener">E-Rechnung 1-Klick</a>
+          <a href="https://github.com/RubynVedder/36-strategems-in-the-mirror" target="_blank" rel="noopener">36 Strategeme im Spiegel</a>
+        </div>
+      </div>
+    </div>
+    <div class="container footer-tags-subtle">
+      <div class="tele-head">
+        <div class="tele-head-left">
+          <span class="kicker" data-i18n="matrix_kicker">THEMEN-MATRIX</span>
+          <span class="tele-sub" data-i18n="filter_sub">Filtert Videos &amp; Repositories gleichzeitig</span>
+        </div>
+        <div class="tele-head-right">
+          <button type="button" class="link-pill" id="resetFilterBtn" hidden data-i18n="reset_btn">Filter löschen ×</button>
+          <button type="button" class="link-pill" id="toggleAllTagsBtn" data-i18n="more_tags">Alle Schlagworte +</button>
+        </div>
+      </div>
+      <div class="tag-ribbon" id="tagCloud"></div>
+    </div>
+    <div class="container footer-bottom">
+      <span>© 2026 Rubyn Vedder · Rubyn AI</span>
+      <span>Emmerich am Rhein · Germany</span>
+    </div>
+  </footer>
+
+  <!-- Cinema Modal -->
+  <div class="modal-backdrop" id="videoModal" hidden role="dialog" aria-modal="true" aria-labelledby="modalVideoTitle">
+    <div class="modal-box cinema-modal">
+      <div class="modal-topbar">
+        <span id="modalVideoMeta" class="kicker"></span>
+        <button type="button" class="close-btn" id="closeVideoModal">✕</button>
+      </div>
+      <div class="player-aspect">
+        <iframe id="cinemaIframe" src="" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+      </div>
+      <div class="modal-details">
+        <div class="modal-title-bar">
+          <h3 id="modalVideoTitle"></h3>
+          <div id="modalVideoActions" class="modal-btn-group"></div>
+        </div>
+        <div id="modalVideoTags" class="modal-tag-row"></div>
+        <pre id="modalVideoDesc" class="modal-desc-box"></pre>
+      </div>
+    </div>
+  </div>
+
+  <!-- Command Palette (Strg + K) -->
+  <div class="modal-backdrop" id="cmdModal" hidden role="dialog" aria-modal="true" aria-label="Schnellsuche">
+    <div class="modal-box cmd-modal">
+      <div class="cmd-head">
+        <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg>
+        <input type="text" id="cmdInput" placeholder="Videos, Repos, Code-Sprachen oder #Hashtags suchen…" autocomplete="off" />
+        <button type="button" class="close-btn" id="closeCmdModal">Esc</button>
+      </div>
+      <div class="cmd-list" id="cmdResults"></div>
+      <div class="cmd-footer">
+        <span><kbd>↑</kbd><kbd>↓</kbd> Auswahl</span>
+        <span><kbd>Enter</kbd> Öffnen</span>
+        <span><kbd>Esc</kbd> Schließen</span>
+      </div>
+    </div>
+  </div>
+
+  <div class="toast" id="toast" hidden></div>
+
+  <script src="data.js"></script>
+  <script src="app.js"></script>
+  <script src="i18n_full.js"></script>
+</body>
+</html>

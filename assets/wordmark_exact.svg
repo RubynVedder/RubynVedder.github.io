@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 128" fill="none" class="exact-wordmark-img">
+  <defs>
+    <linearGradient id="aiBlueGrad" x1="560" y1="15" x2="740" y2="85" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#38e8ff"/>
+      <stop offset="50%" stop-color="#1d9bf0"/>
+      <stop offset="100%" stop-color="#2563eb"/>
+    </linearGradient>
+    <filter id="aiBlueGlow" x="-15%" y="-25%" width="130%" height="150%">
+      <feGaussianBlur stdDeviation="4" result="blur"/>
+      <feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+  <!-- RUBYN: Exakte weite, abgerundete Sci-Fi-Blockbuchstaben mit offenem R wie im Bild -->
+  <g fill="#ffffff">
+    <!-- R (oben & rechts abgerundet, unten links offen wie im Logo) -->
+    <path d="M12 18 H72 C89 18 97 26 97 40 C97 52 90 59 77 61 L99 82 H78 L58 62 H12 V49 H70 C78 49 81 46 81 40 C81 34 78 31 70 31 H12 Z M12 62 H28 V82 H12 Z"/>
+    <!-- U -->
+    <path d="M118 18 H134 V56 C134 65 139 69 149 69 H176 C186 69 191 65 191 56 V18 H207 V58 C207 74 198 82 179 82 H146 C127 82 118 74 118 58 Z"/>
+    <!-- B -->
+    <path d="M230 18 H292 C307 18 315 24 315 35 C315 43 310 47 302 49 C312 51 317 56 317 65 C317 76 308 82 292 82 H230 Z M246 30 V43 H288 C295 43 299 41 299 36.5 C299 32 295 30 288 30 Z M246 55 V70 H290 C297 70 301 68 301 62.5 C301 57 297 55 290 55 Z"/>
+    <!-- Y -->
+    <path d="M332 18 H352 L383 48 L414 18 H434 L391 59 V82 H375 V59 Z"/>
+    <!-- N -->
+    <path d="M449 18 H467 L519 62 V18 H535 V82 H517 L465 38 V82 H449 Z"/>
+  </g>
+  <!-- AI in leuchtendem Cyan-Blau -->
+  <g fill="url(#aiBlueGrad)" filter="url(#aiBlueGlow)">
+    <!-- A -->
+    <path d="M622 18 H642 L680 82 H661 L652 67 H612 L603 82 H584 Z M632 34 L620 55 H644 Z"/>
+    <!-- I -->
+    <rect x="698" y="18" width="18" height="64"/>
+  </g>
+  <!-- DETERMINISTIC AI ARCHITECTURE exakt unter RUBYN AI -->
+  <text x="364" y="116" text-anchor="middle" fill="#8fa3bf" font-family="Inter, system-ui, sans-serif" font-weight="500" font-size="22" letter-spacing="7.2">DETERMINISTIC AI ARCHITECTURE</text>
+</svg>
