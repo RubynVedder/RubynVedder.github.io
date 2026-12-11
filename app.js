@@ -14,7 +14,8 @@
     showAllRepos: false,
     archStep: 0,
     cmdSelectedIndex: 0,
-    cmdFiltered: []
+    cmdFiltered: [],
+    openVideoId: null
   };
   const I18N = {
     de: {
@@ -149,6 +150,10 @@ if (backfeed_plug_detected) {
     return lines[0] || "";
   }
 
+  function videoDesc(v) {
+    return (state.lang === "en" && v && v.description_en) ? v.description_en : (v ? v.description : "");
+  }
+
   function findMatchingRepo(video) {
     const m = String(video.description || "").match(/github\.com\/RubynVedder\/([A-Za-z0-9_.-]+)/i);
     if (m) {
@@ -279,7 +284,7 @@ if (backfeed_plug_detected) {
       </button>
       <div class="deck-info">
         <h3>${esc(v.title)}</h3>
-        <p>${esc(cleanSummary(v.description))}</p>
+        <p>${esc(cleanSummary(videoDesc(v)))}</p>
         <div class="card-actions">
           <button type="button" class="action-primary" data-open-video="${esc(v.id)}">▶ ${I18N[state.lang].watch}</button>
           <div class="action-links">
@@ -373,7 +378,7 @@ if (backfeed_plug_detected) {
     const badge = document.getElementById("videoCountBadge");
     if (!grid) return;
 
-    const filtered = videos.filter(v => passesFilters(`${v.title} ${v.description} ${(v.tags || []).join(" ")}`, extractHashtags(v.description)));
+    const filtered = videos.filter(v => passesFilters(`${v.title} ${v.description} ${v.description_en || ""} ${(v.tags || []).join(" ")}`, extractHashtags(v.description)));
     if (badge) badge.textContent = `${filtered.length}/${videos.length}`;
 
     const isFiltering = Boolean(state.activeTag || state.searchQuery.trim());
@@ -400,7 +405,7 @@ if (backfeed_plug_detected) {
               ${repo ? `<span>${esc(repo.name)}</span>` : ""}
             </div>
             <h3 class="card-h3">${esc(v.title)}</h3>
-            <p class="card-p">${esc(cleanSummary(v.description))}</p>
+            <p class="card-p">${esc(cleanSummary(videoDesc(v)))}</p>
             <div class="inline-tags">
               ${tags.map(t => `<button type="button" class="inline-tag" data-tag="${esc(t)}">${esc(t)}</button>`).join("")}
             </div>
@@ -509,12 +514,13 @@ if (backfeed_plug_detected) {
   function openVideoModal(videoId) {
     const v = videos.find(item => item.id === videoId);
     if (!v) return;
+    state.openVideoId = v.id;
     const modal = document.getElementById("videoModal");
     const iframe = document.getElementById("cinemaIframe");
     const repo = findMatchingRepo(v);
     document.getElementById("modalVideoMeta").textContent = `YOUTUBE · ${formatDate(v.upload_date)} · ${v.duration_string || ""}`;
     document.getElementById("modalVideoTitle").textContent = v.title;
-    document.getElementById("modalVideoDesc").textContent = v.description || "";
+    document.getElementById("modalVideoDesc").textContent = videoDesc(v) || "";
     document.getElementById("modalVideoActions").innerHTML = `
       ${repo ? `<a href="${esc(repo.html_url)}" target="_blank" rel="noopener" class="btn-sec" style="padding:7px 13px;font-size:0.8rem">GitHub: ${esc(repo.name)} ↗</a>` : ""}
       <a href="${esc(v.url)}" target="_blank" rel="noopener" class="btn-main" style="padding:7px 13px;font-size:0.8rem">YouTube ↗</a>
@@ -530,6 +536,7 @@ if (backfeed_plug_detected) {
   function closeVideoModal() {
     const modal = document.getElementById("videoModal");
     const iframe = document.getElementById("cinemaIframe");
+    state.openVideoId = null;
     if (modal) modal.hidden = true;
     if (iframe) iframe.src = "";
     document.body.style.overflow = "";
@@ -560,7 +567,7 @@ if (backfeed_plug_detected) {
         type: "VIDEO",
         title: v.title,
         sub: `${formatDate(v.upload_date)} · ${v.duration_string || ""}`,
-        search: `${v.title} ${v.description}`,
+        search: `${v.title} ${v.description} ${v.description_en || ""}`,
         action: () => { closeCmdModal(); openVideoModal(v.id); }
       })),
       ...repos.map(r => ({
@@ -611,6 +618,11 @@ if (backfeed_plug_detected) {
     renderTagCloud();
     renderVideos();
     renderRepos();
+    if (state.openVideoId) {
+      const ov = videos.find(item => item.id === state.openVideoId);
+      const descEl = document.getElementById("modalVideoDesc");
+      if (ov && descEl) descEl.textContent = videoDesc(ov) || "";
+    }
   }
 
   document.addEventListener("click", e => {
