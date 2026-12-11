@@ -2175,8 +2175,24 @@ footer,
 
 /* === MOBILE FOOTER CHIP ALIGN (<= 768px) === */
 @media (max-width: 768px) {
-  footer .header-chip-static {
+  footer .footer-grid > div:first-child a,
+  footer .footer-grid > div:first-child .brand,
+  footer .footer-brand {
+    display: flex !important;
+    flex-direction: column !important;
+    align-items: center !important;
+    justify-content: center !important;
+    width: 100% !important;
+    margin: 0 auto 12px auto !important;
+    padding: 0 !important;
+  }
+
+  footer .footer-grid > div:first-child a > :first-child,
+  footer .footer-grid > div:first-child .brand > :first-child,
+  footer .footer-brand > :first-child {
     margin: 0 auto !important;
-    transform: translateX(18px) !important;
+    left: auto !important;
+    right: auto !important;
+    transform: translateX(26px) !important;
   }
 }
