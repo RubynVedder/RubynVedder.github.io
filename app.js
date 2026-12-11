@@ -10,6 +10,8 @@
     searchQuery: "",
     repoLang: "ALL",
     repoSort: "updated",
+    showAllVideos: false,
+    showAllRepos: false,
     archStep: 0,
     cmdSelectedIndex: 0,
     cmdFiltered: []
@@ -35,6 +37,8 @@
       reset_btn: "Filter löschen ×",
       more_tags: "Alle Schlagworte +",
       less_tags: "Weniger anzeigen −",
+      show_more_items: "Mehr anzeigen",
+      show_less_items: "Weniger anzeigen −",
       sec_videos: "Erklärvideos & Live-Simulationen",
       sec_repos: "Quellcode & Releases",
       watch: "Ansehen",
@@ -61,6 +65,8 @@
       reset_btn: "Clear filter ×",
       more_tags: "All tags +",
       less_tags: "Show fewer −",
+      show_more_items: "Show more",
+      show_less_items: "Show fewer −",
       sec_videos: "Explainer Videos & Live Simulations",
       sec_repos: "Source Code & Releases",
       watch: "Watch",
@@ -350,6 +356,18 @@ if (backfeed_plug_detected) {
     return true;
   }
 
+
+  function getCardTone(index) {
+    const tones = [
+      { cls: "tone-green", label: "VERIFIED · STABLE" },
+      { cls: "tone-neutral", label: "ARCHITECTURE" },
+      { cls: "tone-cyan", label: "DETERMINISTIC" },
+      { cls: "tone-green", label: "OPEN SOURCE" },
+      { cls: "tone-neutral", label: "LOCAL ENGINE" }
+    ];
+    return tones[index % tones.length];
+  }
+
   function renderVideos() {
     const grid = document.getElementById("videoGrid");
     const badge = document.getElementById("videoCountBadge");
@@ -358,13 +376,19 @@ if (backfeed_plug_detected) {
     const filtered = videos.filter(v => passesFilters(`${v.title} ${v.description} ${(v.tags || []).join(" ")}`, extractHashtags(v.description)));
     if (badge) badge.textContent = `${filtered.length}/${videos.length}`;
 
-    grid.innerHTML = filtered.map(v => {
-      const tags = extractHashtags(v.description).slice(0, 4);
+    const isFiltering = Boolean(state.activeTag || state.searchQuery.trim());
+    const visible = (isFiltering || state.showAllVideos) ? filtered : filtered.slice(0, 6);
+
+    grid.innerHTML = visible.map((v, idx) => {
+      const tags = extractHashtags(v.description).slice(0, 3);
       const repo = findMatchingRepo(v);
+      const tone = getCardTone(idx);
       return `
-        <article class="spotlight-card media-card">
-          <div class="thumb-box" data-open-video="${esc(v.id)}">
+        <article class="spotlight-card media-card ${tone.cls}">
+          <div class="thumb-box thumb-calm" data-open-video="${esc(v.id)}">
             <img src="https://i.ytimg.com/vi/${esc(v.id)}/hqdefault.jpg" alt="${esc(v.title)}" loading="lazy" />
+            <div class="thumb-calm-tint"></div>
+            <span class="thumb-tone-pill">${tone.label}</span>
             <div class="thumb-play">
               <span><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg></span>
             </div>
@@ -392,6 +416,25 @@ if (backfeed_plug_detected) {
         </article>
       `;
     }).join("");
+
+    let wrap = document.getElementById("videoMoreWrap");
+    if (!wrap) {
+      wrap = document.createElement("div");
+      wrap.id = "videoMoreWrap";
+      wrap.className = "show-more-wrap";
+      grid.insertAdjacentElement("afterend", wrap);
+    }
+    if (!isFiltering && filtered.length > 6) {
+      const rest = filtered.length - 6;
+      const lbl = state.showAllVideos
+        ? I18N[state.lang].show_less_items
+        : `${I18N[state.lang].show_more_items} (+${rest})`;
+      wrap.innerHTML = `<button type="button" class="btn-sec show-more-btn" id="toggleVideosMoreBtn">${lbl}</button>`;
+      wrap.hidden = false;
+    } else {
+      wrap.innerHTML = "";
+      wrap.hidden = true;
+    }
   }
 
   function renderRepos() {
@@ -411,10 +454,13 @@ if (backfeed_plug_detected) {
 
     if (badge) badge.textContent = `${list.length}/${repos.length}`;
 
-    grid.innerHTML = list.map(r => {
+    const isFiltering = Boolean(state.activeTag || state.searchQuery.trim() || state.repoLang !== "ALL");
+    const visible = (isFiltering || state.showAllRepos) ? list : list.slice(0, 6);
+
+    grid.innerHTML = visible.map(r => {
       const lang = r.language || "Docs / Markdown";
       const color = LANG_COLORS[r.language] || "#94a3b8";
-      const topics = (r.topics || []).slice(0, 5);
+      const topics = (r.topics || []).slice(0, 3);
       return `
         <article class="spotlight-card media-card">
           <div class="card-inner">
@@ -439,6 +485,25 @@ if (backfeed_plug_detected) {
         </article>
       `;
     }).join("");
+
+    let wrap = document.getElementById("repoMoreWrap");
+    if (!wrap) {
+      wrap = document.createElement("div");
+      wrap.id = "repoMoreWrap";
+      wrap.className = "show-more-wrap";
+      grid.insertAdjacentElement("afterend", wrap);
+    }
+    if (!isFiltering && list.length > 6) {
+      const rest = list.length - 6;
+      const lbl = state.showAllRepos
+        ? I18N[state.lang].show_less_items
+        : `${I18N[state.lang].show_more_items} (+${rest})`;
+      wrap.innerHTML = `<button type="button" class="btn-sec show-more-btn" id="toggleReposMoreBtn">${lbl}</button>`;
+      wrap.hidden = false;
+    } else {
+      wrap.innerHTML = "";
+      wrap.hidden = true;
+    }
   }
 
   function openVideoModal(videoId) {
