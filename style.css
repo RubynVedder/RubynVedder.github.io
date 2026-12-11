@@ -2111,3 +2111,63 @@ footer,
   color: #7dd3fc;
   border: 1px solid rgba(56, 189, 248, 0.35);
 }
+
+
+/* === MOBILE FOOTER CENTER FIX (<= 768px) === */
+@media (max-width: 768px) {
+  footer,
+  .site-footer,
+  .footer-grid {
+    display: flex !important;
+    flex-direction: column !important;
+    align-items: center !important;
+    text-align: center !important;
+  }
+
+  .footer-grid > * {
+    width: 100% !important;
+    display: flex !important;
+    flex-direction: column !important;
+    align-items: center !important;
+    text-align: center !important;
+  }
+
+  footer .brand,
+  footer .header-exact-brand,
+  .footer-brand {
+    flex-direction: column !important;
+    align-items: center !important;
+    justify-content: center !important;
+    transform: none !important;
+    margin: 0 auto 12px auto !important;
+    gap: 10px !important;
+  }
+
+  footer .header-wordmark-box {
+    align-items: center !important;
+    margin: 0 auto !important;
+  }
+
+  footer p {
+    text-align: center !important;
+    margin-left: auto !important;
+    margin-right: auto !important;
+    max-width: 340px !important;
+  }
+
+  footer ul,
+  footer nav,
+  .footer-col,
+  .footer-links {
+    display: flex !important;
+    flex-direction: column !important;
+    align-items: center !important;
+    text-align: center !important;
+    padding-left: 0 !important;
+  }
+
+  footer a {
+    justify-content: center !important;
+    text-align: center !important;
+  }
+}
