@@ -2213,3 +2213,11 @@ footer,
     height: auto !important;
   }
 }
+
+
+/* === DESKTOP FOOTER LINKS NUDGE (>= 769px) === */
+@media (min-width: 769px) {
+  .footer-links-group {
+    margin-right: 48px !important;
+  }
+}
