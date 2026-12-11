@@ -626,6 +626,13 @@ if (backfeed_plug_detected) {
   }
 
   document.addEventListener("click", e => {
+    const moreBtn = e.target.closest("#toggleVideosMoreBtn");
+    if (moreBtn) {
+      state.showAllVideos = !state.showAllVideos;
+      renderVideos();
+      return;
+    }
+
     const vid = e.target.closest("[data-open-video]");
     if (vid) { openVideoModal(vid.getAttribute("data-open-video")); return; }
 
