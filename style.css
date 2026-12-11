@@ -1887,3 +1887,152 @@ footer,
   transform: scale(1.03);
   pointer-events: none !important;
 }
+
+
+/* === MOBILE RESPONSIVE FIX (<= 768px) === */
+@media (max-width: 768px) {
+  html, body {
+    overflow-x: hidden;
+    max-width: 100%;
+  }
+
+  .container {
+    padding-left: 16px !important;
+    padding-right: 16px !important;
+  }
+
+  /* 1. Topbar: Logo links proportional verkleinern, rechts kompakter Such-Button + Sprache */
+  .topbar-inner {
+    gap: 8px !important;
+    padding-top: 10px !important;
+    padding-bottom: 10px !important;
+  }
+
+  .header-exact-brand {
+    transform: scale(0.76);
+    transform-origin: left center;
+    flex-shrink: 1;
+    min-width: 0;
+  }
+
+  .topbar-actions {
+    gap: 6px !important;
+    flex-shrink: 0;
+    margin-left: auto;
+  }
+
+  .cmd-btn {
+    padding: 8px 10px !important;
+  }
+
+  .cmd-btn span,
+  .cmd-btn kbd {
+    display: none !important;
+  }
+
+  .lang-btn {
+    padding: 8px 9px !important;
+    font-size: 11px !important;
+  }
+
+  /* 2. Hero-Bereich: Chip unverzerrt zentrieren & Text sauber darunter umbrechen */
+  .hero {
+    padding-top: 24px !important;
+    padding-bottom: 36px !important;
+  }
+
+  .hero-chip-showcase {
+    flex-direction: column !important;
+    align-items: center !important;
+    text-align: center !important;
+    gap: 14px !important;
+    margin-bottom: 18px !important;
+  }
+
+  .chip-reactor.exact-logo-stage {
+    width: 112px !important;
+    height: 112px !important;
+    min-width: 112px !important;
+    flex-shrink: 0 !important;
+  }
+
+  .chip-reactor.exact-logo-stage img {
+    width: 100% !important;
+    height: 100% !important;
+    object-fit: contain !important;
+  }
+
+  .hero-badge-stack {
+    align-items: center !important;
+    width: 100% !important;
+  }
+
+  .pill-badge {
+    font-size: 11px !important;
+    letter-spacing: 0.06em !important;
+    padding: 6px 12px !important;
+    justify-content: center !important;
+    flex-wrap: wrap !important;
+    text-align: center !important;
+  }
+
+  .hero-meta-line {
+    font-size: 13px !important;
+    text-align: center !important;
+  }
+
+  .brand-lockup-hero {
+    display: flex !important;
+    justify-content: center !important;
+    margin: 6px 0 14px 0 !important;
+  }
+
+  .exact-wordmark-img {
+    width: 100% !important;
+    max-width: 340px !important;
+    height: auto !important;
+  }
+
+  .hero-subtitle {
+    text-align: center !important;
+    font-size: 20px !important;
+  }
+
+  .hero-lead {
+    text-align: center !important;
+    font-size: 15px !important;
+    line-height: 1.55 !important;
+  }
+
+  /* 3. Buttons & KPI-Karten sauber auf volle Breite stapeln */
+  .hero-buttons {
+    flex-direction: column !important;
+    align-items: stretch !important;
+    width: 100% !important;
+    gap: 10px !important;
+  }
+
+  .hero-buttons .btn-main,
+  .hero-buttons .btn-sec {
+    width: 100% !important;
+    justify-content: center !important;
+    text-align: center !important;
+  }
+
+  .kpi-strip {
+    grid-template-columns: repeat(3, 1fr) !important;
+    gap: 8px !important;
+  }
+
+  .kpi-box {
+    padding: 10px 6px !important;
+  }
+
+  .kpi-val {
+    font-size: 20px !important;
+  }
+
+  .kpi-lbl {
+    font-size: 9px !important;
+  }
+}
