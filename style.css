@@ -2171,3 +2171,12 @@ footer,
     text-align: center !important;
   }
 }
+
+
+/* === MOBILE FOOTER CHIP ALIGN (<= 768px) === */
+@media (max-width: 768px) {
+  footer .header-chip-static {
+    margin: 0 auto !important;
+    transform: translateX(18px) !important;
+  }
+}
