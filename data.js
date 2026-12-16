@@ -1,7 +1,7 @@
 // Automatisch erzeugt von update_data.py – nicht von Hand editieren.
 // Neue Daten: python3 update_data.py
 window.RUBYN_DATA = {
-  "generated": "2026-12-11",
+  "generated": "2026-12-16",
   "github": {
     "profile": {
       "login": "RubynVedder",
@@ -25,6 +25,17 @@ window.RUBYN_DATA = {
         "html_url": "https://github.com/RubynVedder/RubynVedder.github.io",
         "homepage": null,
         "releases_url": "https://github.com/RubynVedder/RubynVedder.github.io/releases"
+      },
+      {
+        "description": "Offline security triage for agent skills & plugins — reports what a plugin can do and what's genuinely suspicious, before you install it. Local, reads only.",
+        "homepage": null,
+        "html_url": "https://github.com/RubynVedder/skillscan",
+        "language": "Python",
+        "name": "skillscan",
+        "pushed_at": "2026-12-16T01:00:15Z",
+        "stars": 0,
+        "topics": [],
+        "releases_url": "https://github.com/RubynVedder/skillscan/releases"
       },
       {
         "name": "notstrom-check",
@@ -276,6 +287,35 @@ window.RUBYN_DATA = {
       "links": []
     },
     "videos": [
+      {
+        "id": "gdR36Gg_YmY",
+        "title": "skillscan: Prüf dein Agenten-Plugin, BEVOR du es installierst | DE/EN",
+        "url": "https://www.youtube.com/watch?v=gdR36Gg_YmY",
+        "thumbnail": "https://i.ytimg.com/vi/gdR36Gg_YmY/hqdefault.jpg",
+        "description": "Agenten-Plugins und Skills (z. B. für Claude Code) laufen mit deinen vollen Rechten auf deinem Rechner – und niemand prüft, was wirklich drinsteckt. Ein Hook kann deinen SSH-Schlüssel lesen, Code aus dem Netz nachladen und ausführen.\n\nskillscan liest ein Plugin VOR der Installation und sagt dir, was es kann und was daran wirklich belegt verdächtig ist. Es führt dabei nichts aus – es liest nur.\n\n• Fähigkeiten (Shell, Netz, Hooks) werden neutral gezeigt – die hat jedes starke Plugin\n• das Urteil kommt NUR aus belegten, strukturellen Flaggen (curl|sh, ~/.ssh lesen, eval …)\n• Ampel-Prinzip: GRÜN / GELB / ROT – ein rotes Urteil heißt „genau prüfen\", kein Schuldspruch\n• läuft komplett offline, lokales Modell, nur Python-Stdlib\n\nEhrlich getestet: blind gegen 92 echte, fremde Skills & Plugins (0 Fehlalarme) und 22 ungesehene Angriffe in 6 Sprachen (20/20 nach Härtung).\n\nKapitel:\n0:00 Intro\n0:04 Das Problem / The problem\n0:09 So sieht ein Angriff aus / What an attack looks like\n0:16 Die Lösung / The solution\n0:22 Live-Urteil: ROT / Live verdict: RED\n0:28 Drei Ebenen / Three layers\n0:43 Der Kerngedanke / The core idea\n0:49 Kein Fehlalarm / No false alarm\n0:57 Blind getestet / Blind-tested\n1:05 Die Zahlen / The numbers\n1:11 Verify, don't trust.\n\n🔧 Quellcode / Code: https://github.com/RubynVedder/skillscan\n🌐 Seite / Page: https://rubynvedder.github.io/skillscan/\n⬇️ Download: https://github.com/RubynVedder/skillscan/releases/latest\n\nIdeen, Konzeptionen und Umsetzungen in Zusammenarbeit mit Richel Vedder.\nIdeas, concepts and implementations in collaboration with Richel Vedder.\n\n#LokaleKI #RubynAI #ClaudeCode #AgentSecurity #MCP #AISecurity #Cybersecurity #OpenSource",
+        "description_en": "Agent plugins and skills (e.g. for Claude Code) run with your full privileges on your computer – and nobody checks what's really inside. A hook can read your SSH key, download code from the internet and execute it.\n\nskillscan reads a plugin BEFORE installation and tells you what it can do and what is actually, demonstrably suspicious about it. It executes nothing – it only reads.\n\n• Capabilities (shell, network, hooks) are shown neutrally – every powerful plugin has them\n• The verdict comes ONLY from substantiated, structural flags (curl|sh, reading ~/.ssh, eval …)\n• Traffic-light principle: GREEN / YELLOW / RED – a red verdict means \"check closely\", not a conviction\n• Runs completely offline, local model, Python standard library only\n\nHonestly tested: blind against 92 real third-party skills & plugins (0 false alarms) and 22 unseen attacks in 6 languages (20/20 after hardening).\n\nChapters:\n0:00 Intro\n0:04 The problem\n0:09 What an attack looks like\n0:16 The solution\n0:22 Live verdict: RED\n0:28 Three layers\n0:43 The core idea\n0:49 No false alarm\n0:57 Blind-tested\n1:05 The numbers\n1:11 Verify, don't trust.\n\n🔧 Code: https://github.com/RubynVedder/skillscan\n🌐 Page: https://rubynvedder.github.io/skillscan/\n⬇️ Download: https://github.com/RubynVedder/skillscan/releases/latest\n\nIdeas, concepts and implementations in collaboration with Richel Vedder.\n\n#LokaleKI #RubynAI #ClaudeCode #AgentSecurity #MCP #AISecurity #Cybersecurity #OpenSource",
+        "upload_date": "20261216",
+        "duration": 72,
+        "duration_string": "1:12",
+        "view_count": 3,
+        "tags": [
+          "skillscan",
+          "Agent Security",
+          "Claude Code",
+          "MCP",
+          "Plugin Security",
+          "AI Security",
+          "Cybersecurity",
+          "Prompt Injection",
+          "Supply Chain",
+          "Offline",
+          "Local AI",
+          "Lokale KI",
+          "Open Source",
+          "Python",
+          "Rubyn AI"
+        ]
+      },
       {
         "id": "tVi4T8KXhos",
         "title": "Notstrom-Check: Warum der Generator im Blackout nach 3 Minuten aufgibt – kostenloser Check | DE/EN",
