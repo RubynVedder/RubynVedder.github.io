@@ -86,6 +86,8 @@
       "Create and validate compliant ZUGFeRD / EN 16931 e-invoices in one click — 100% local, free, without account or cloud.",
 
     // Alle 12 Video-Titel & Beschreibungen
+    "Kaskadenkompass: Wann kippt Ihr Standort beim Stromausfall? KRITIS-Resilienzplan kostenlos prüfen":
+      "Kaskadenkompass: When Does Your Site Tip Over in a Power Outage? Check Your KRITIS Resilience Plan for Free",
     "skillscan: Prüf dein Agenten-Plugin, BEVOR du es installierst | DE/EN":
       "skillscan: Check Your Agent Plugin BEFORE You Install It | DE/EN",
     "Notstrom-Check: Warum der Generator im Blackout nach 3 Minuten aufgibt – kostenloser Check | DE/EN":

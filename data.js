@@ -9,7 +9,7 @@ window.RUBYN_DATA = {
       "bio": "AI Architect focused on high-security system structures and innovative software design.",
       "avatar_url": "https://avatars.githubusercontent.com/u/86135069?v=4",
       "followers": 1,
-      "public_repos": 13,
+      "public_repos": 14,
       "html_url": "https://github.com/RubynVedder",
       "location": "Germany",
       "created_at": "2021-06-19T00:29:38Z"
@@ -25,6 +25,22 @@ window.RUBYN_DATA = {
         "html_url": "https://github.com/RubynVedder/RubynVedder.github.io",
         "homepage": null,
         "releases_url": "https://github.com/RubynVedder/RubynVedder.github.io/releases"
+      },
+      {
+        "name": "kaskadenkompass",
+        "description": "Wann kippt Ihr Standort? Ausfall-Kaskaden minutengenau durchrechnen + Resilienzplan-Entwurf nach § 13 KRITISDachG – offline, nur Python.",
+        "language": "Python",
+        "topics": [
+          "kritis",
+          "resilience",
+          "python",
+          "offline"
+        ],
+        "stars": 0,
+        "pushed_at": "2026-12-16T03:15:00Z",
+        "html_url": "https://github.com/RubynVedder/kaskadenkompass",
+        "homepage": "https://rubynvedder.github.io/kaskadenkompass/",
+        "releases_url": "https://github.com/RubynVedder/kaskadenkompass/releases"
       },
       {
         "description": "Offline security triage for agent skills & plugins — reports what a plugin can do and what's genuinely suspicious, before you install it. Local, reads only.",
@@ -287,6 +303,43 @@ window.RUBYN_DATA = {
       "links": []
     },
     "videos": [
+      {
+        "id": "f3IMbRhpmBg",
+        "title": "Kaskadenkompass: Wann kippt Ihr Standort beim Stromausfall? KRITIS-Resilienzplan kostenlos prüfen",
+        "url": "https://www.youtube.com/watch?v=f3IMbRhpmBg",
+        "thumbnail": "https://i.ytimg.com/vi/f3IMbRhpmBg/hqdefault.jpg",
+        "description": "Der Strom fällt aus. Die USV hält 120 Minuten – reicht das? Ausfälle laufen als Kaskade: Nach 50 Minuten ist das Wasser weg, die Sprinkler fallen aus, der Brandschutz ist blockiert. Lange bevor es jemand merkt. Solche Ketten rechnet im Alltag kaum jemand durch – und Maßnahmen wie eine mobile Notkühlung wirken oft erst, nachdem der Prozess schon gekippt ist.\n\nKaskadenkompass rechnet die Kaskade minutengenau durch und zeigt, wo Ihr Resilienzplan Lücken hat. Kostenlos, komplett offline, nur Python:\n✅ Puffer → Dienste → Prozesse: wann kippt was?\n✅ Failover-Verzögerung und Abhängigkeiten werden mitgerechnet\n✅ Maßnahmen-Check: rechtzeitig, verspätet oder ohne Nachweis\n✅ Lückenbericht: ungedeckt · verspätet · fehlt · Hinweis\n✅ Ausgabe als Text, JSON, SVG und Resilienzplan-Entwurf nach § 13 Abs. 4 KRITISDachG\n✅ 84 Tests, deterministisch, keine Cloud, kein Netz\n\nKapitel:\n0:00 Intro\n0:05 Das Problem: Stromausfall\n0:12 Ausfälle laufen als Kaskade\n0:21 Die Lösung: Kaskadenkompass\n0:31 Eingabe\n0:50 Die Kaskade läuft\n1:22 Zeitstrahl\n1:41 Maßnahmen-Check\n2:02 Lückenbericht\n2:22 Ergebnis\n2:40 Download\n\n🇬🇧 Kaskadenkompass is a free, offline tool that calculates outage cascades minute by minute (buffers → services → processes), checks whether your measures act in time and drafts a resilience plan following the German KRITIS umbrella act. Python standard library only.\n\n⬇️ Direkter Download / Direct download:\nhttps://github.com/RubynVedder/kaskadenkompass/releases/latest\nProjektseite: https://rubynvedder.github.io/kaskadenkompass/\nAnleitung & Quellcode / Guide & source: https://github.com/RubynVedder/kaskadenkompass\nSchwester-Werkzeug KRITIS-CRS: https://github.com/RubynVedder/kritis-crs\n\n⚠ Modellrechnung – ersetzt keine Risikoanalyse nach § 12 KRITISDachG und keine Rechtsberatung. Alle gezeigten Daten sind synthetisch.\n\nIdeen, Konzeptionen und Umsetzungen in Zusammenarbeit mit Richel Vedder.\nIdeas, concepts and implementations in collaboration with Richel Vedder.\n\n#KRITIS #Resilienz #Stromausfall #LokaleKI #RubynAI",
+        "description_en": "The power goes out. The UPS lasts 120 minutes – is that enough? Outages run as a cascade: after 50 minutes the water is gone, the sprinklers fail, fire protection is blocked – long before anyone notices. Hardly anyone calculates these chains, and measures such as mobile emergency cooling often only act after the process has already tipped.\n\nKaskadenkompass calculates the cascade minute by minute and shows where your resilience plan has gaps. Free, fully offline, Python only:\n✅ Buffers → services → processes: what tips over when?\n✅ Failover delays and dependencies included\n✅ Measure check: timely, late or without evidence\n✅ Gap report: uncovered · late · missing · note\n✅ Output as text, JSON, SVG and a resilience plan draft (§ 13 (4) KRITISDachG)\n✅ 84 tests, deterministic, no cloud, no network\n\nChapters:\n0:00 Intro\n0:05 The problem: power outage\n0:12 Outages run as cascades\n0:21 The solution: Kaskadenkompass\n0:31 Input\n0:50 The cascade runs\n1:22 Timeline\n1:41 Measure check\n2:02 Gap report\n2:22 Result\n2:40 Download\n\n⬇️ Direct download: https://github.com/RubynVedder/kaskadenkompass/releases/latest\nPage: https://rubynvedder.github.io/kaskadenkompass/\nGuide & source: https://github.com/RubynVedder/kaskadenkompass\nSister tool KRITIS-CRS: https://github.com/RubynVedder/kritis-crs\n\n⚠ Model calculation – not a risk analysis under § 12 KRITISDachG and not legal advice. All data shown is synthetic.\n\nIdeas, concepts and implementations in collaboration with Richel Vedder.\n\n#KRITIS #Resilienz #Stromausfall #LokaleKI #RubynAI",
+        "upload_date": "20261216",
+        "duration": 175,
+        "duration_string": "2:55",
+        "view_count": 0,
+        "tags": [
+          "Kaskadenkompass",
+          "KRITIS",
+          "KRITISDachG",
+          "Resilienzplan",
+          "Resilienz",
+          "Stromausfall",
+          "Blackout",
+          "USV",
+          "Notstrom",
+          "Kaskadeneffekt",
+          "Abhängigkeiten",
+          "Business Continuity",
+          "BCM",
+          "Notfallplanung",
+          "kritische Infrastruktur",
+          "Risikomanagement",
+          "Python",
+          "Open Source",
+          "kostenlos",
+          "offline",
+          "Rubyn AI",
+          "resilience plan",
+          "cascading failure"
+        ]
+      },
       {
         "id": "gdR36Gg_YmY",
         "title": "skillscan: Prüf dein Agenten-Plugin, BEVOR du es installierst | DE/EN",
