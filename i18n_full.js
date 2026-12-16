@@ -86,6 +86,8 @@
       "Create and validate compliant ZUGFeRD / EN 16931 e-invoices in one click — 100% local, free, without account or cloud.",
 
     // Alle 12 Video-Titel & Beschreibungen
+    "skillscan: Prüf dein Agenten-Plugin, BEVOR du es installierst | DE/EN":
+      "skillscan: Check Your Agent Plugin BEFORE You Install It | DE/EN",
     "Notstrom-Check: Warum der Generator im Blackout nach 3 Minuten aufgibt – kostenloser Check | DE/EN":
       "Backup Power Check: Why Generators Fail After 3 Minutes in a Blackout — Free Check | DE/EN",
     "Viele Betriebe und Haushalte kaufen ein Notstromaggregat oder eine Powerstation – und testen es nie unter echter Last. Im Ernstfall schaltet der Generator beim Anlauf der Kühltruhe sofort ab, die Heizung geht auf Störung, oder es wird lebensgefährlich über eine Steckdose eingespeist („Selbstmörderkabel“).":
