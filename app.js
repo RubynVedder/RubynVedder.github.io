@@ -27,7 +27,7 @@
       cmd_label: "Suche",
       hero_sub: "Lokale KI, die man prüfen kann.",
       hero_manifesto: "Die KI schlägt vor, nachvollziehbarer Code entscheidet. Deterministische Werkzeuge für kritische Infrastrukturen, Betriebe und Bürger – offline lauffähig, meist quelloffen und ohne Cloud-Zwang.",
-      cta_latest: "Neueste Demo starten",
+      cta_latest: "Neuestes Video starten",
       m_videos: "ERKLÄRVIDEOS",
       m_repos: "GITHUB-PROJEKTE",
       m_tags: "THEMEN & TAGS",
@@ -55,7 +55,7 @@
       cmd_label: "Search",
       hero_sub: "Local AI you can verify.",
       hero_manifesto: "The AI proposes, transparent code decides. Deterministic tools for critical infrastructure, businesses, and citizens — offline-capable, mostly open source, and without cloud lock-in.",
-      cta_latest: "Watch Latest Demo",
+      cta_latest: "Watch Latest Video",
       m_videos: "EXPLAINER VIDEOS",
       m_repos: "GITHUB PROJECTS",
       m_tags: "TOPICS & TAGS",
@@ -482,7 +482,7 @@ if (backfeed_plug_detected) {
               <a href="${esc(r.html_url)}" target="_blank" rel="noopener" class="action-primary">Code ↗</a>
               <div class="action-links">
                 <a href="${esc(r.html_url)}/releases" target="_blank" rel="noopener" class="ghost-act">Releases</a>
-                ${r.homepage ? `<a href="${esc(r.homepage)}" target="_blank" rel="noopener" class="ghost-act">Demo ↗</a>` : ""}
+                ${r.homepage ? `<a href="${esc(r.homepage)}" target="_blank" rel="noopener" class="ghost-act">Web ↗</a>` : ""}
                 <button type="button" class="ghost-act" data-copy="${esc(r.html_url)}">${I18N[state.lang].copy}</button>
               </div>
             </div>
