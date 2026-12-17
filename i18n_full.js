@@ -7,7 +7,9 @@
     "03 · Geprüfte Freigabe": "03 · Verified Release",
     "KRITIS · VERBRAUCHERSCHUTZ · LOKALE KI": "CRITICAL INFRASTRUCTURE · CONSUMER SAFETY · LOCAL AI",
     "THEMEN-MATRIX": "TOPIC MATRIX",
-    "GITHUB · OPEN SOURCE · AUDITIERBAR": "GITHUB · OPEN SOURCE · AUDITABLE",
+    "GITHUB · PROJEKTE & DOWNLOADS": "GITHUB · PROJECTS & DOWNLOADS",
+    "Impressum": "Legal notice",
+    "Datenschutz": "Privacy",
 
     // Architektur-Inhalte (alle 3 Schritte)
     "Lokales Sprachmodell erzeugt strukturierten Vorschlag": "Local Language Model Generates a Structured Proposal",

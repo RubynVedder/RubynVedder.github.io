@@ -2221,3 +2221,5 @@ footer,
     margin-right: 48px !important;
   }
 }
+
+.footer-bottom a { color: inherit; text-decoration: underline; }

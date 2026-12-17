@@ -26,10 +26,10 @@
       nav_repos: "Repositories",
       cmd_label: "Suche",
       hero_sub: "Lokale KI, die man prüfen kann.",
-      hero_manifesto: "Die KI schlägt vor, nachvollziehbarer Code entscheidet. Deterministische Werkzeuge für kritische Infrastrukturen, Betriebe und Bürger – offline lauffähig, quelloffen und ohne Cloud-Zwang.",
+      hero_manifesto: "Die KI schlägt vor, nachvollziehbarer Code entscheidet. Deterministische Werkzeuge für kritische Infrastrukturen, Betriebe und Bürger – offline lauffähig, meist quelloffen und ohne Cloud-Zwang.",
       cta_latest: "Neueste Demo starten",
       m_videos: "ERKLÄRVIDEOS",
-      m_repos: "OPEN-SOURCE REPOS",
+      m_repos: "GITHUB-PROJEKTE",
       m_tags: "THEMEN & TAGS",
       m_cloud: "OFFLINE PRÜFBAR",
       arch_title: "Wie Rubyn AI Sicherheit erzwingt",
@@ -54,10 +54,10 @@
       nav_repos: "Repositories",
       cmd_label: "Search",
       hero_sub: "Local AI you can verify.",
-      hero_manifesto: "The AI proposes, transparent code decides. Deterministic tools for critical infrastructure, businesses, and citizens — offline-capable, open source, and without cloud lock-in.",
+      hero_manifesto: "The AI proposes, transparent code decides. Deterministic tools for critical infrastructure, businesses, and citizens — offline-capable, mostly open source, and without cloud lock-in.",
       cta_latest: "Watch Latest Demo",
       m_videos: "EXPLAINER VIDEOS",
-      m_repos: "OPEN-SOURCE REPOS",
+      m_repos: "GITHUB PROJECTS",
       m_tags: "TOPICS & TAGS",
       m_cloud: "OFFLINE VERIFIABLE",
       arch_title: "How Rubyn AI Enforces Safety",
@@ -273,7 +273,7 @@ if (backfeed_plug_detected) {
     const repo = findMatchingRepo(v);
     deck.innerHTML = `
       <button type="button" class="deck-media" data-open-video="${esc(v.id)}">
-        <img src="https://i.ytimg.com/vi/${esc(v.id)}/hqdefault.jpg" alt="${esc(v.title)}" />
+        <img src="assets/thumbs/${esc(v.id)}.jpg" alt="${esc(v.title)}" />
         <div class="deck-overlay">
           <div class="deck-play-btn">
             <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg>
@@ -367,7 +367,7 @@ if (backfeed_plug_detected) {
       { cls: "tone-green", label: "VERIFIED · STABLE" },
       { cls: "tone-neutral", label: "ARCHITECTURE" },
       { cls: "tone-cyan", label: "DETERMINISTIC" },
-      { cls: "tone-green", label: "OPEN SOURCE" },
+      { cls: "tone-green", label: "LOCAL AI" },
       { cls: "tone-neutral", label: "LOCAL ENGINE" }
     ];
     return tones[index % tones.length];
@@ -391,7 +391,7 @@ if (backfeed_plug_detected) {
       return `
         <article class="spotlight-card media-card ${tone.cls}">
           <div class="thumb-box thumb-calm" data-open-video="${esc(v.id)}">
-            <img src="https://i.ytimg.com/vi/${esc(v.id)}/hqdefault.jpg" alt="${esc(v.title)}" loading="lazy" />
+            <img src="assets/thumbs/${esc(v.id)}.jpg" alt="${esc(v.title)}" loading="lazy" />
             <div class="thumb-calm-tint"></div>
             <span class="thumb-tone-pill">${tone.label}</span>
             <div class="thumb-play">
