@@ -598,13 +598,13 @@ window.RUBYN_DATA = {
         ]
       },
       {
-        "id": "gFjKjQpw49U",
+        "id": "pBsVIlWOfL8",
         "title": "ScamLight in Aktion: Fake-Shop-Ampel fürs Handy – 5 Prüfungen, Rot oder Grün",
-        "url": "https://www.youtube.com/watch?v=gFjKjQpw49U",
-        "thumbnail": "https://i.ytimg.com/vi/gFjKjQpw49U/hqdefault.jpg",
+        "url": "https://www.youtube.com/watch?v=pBsVIlWOfL8",
+        "thumbnail": "https://i.ytimg.com/vi/pBsVIlWOfL8/hqdefault.jpg",
         "description": "ScamLight warnt vor Fake-Shops – direkt auf dem Handy. In diesem Video: 5 Prüfungen, Rot oder Grün.\n\nSo geht's:\n• Schutz an: ScamLight prüft jede Adresse im Browser und warnt sofort, bevor man etwas eingibt.\n• Prüfung per Bildschirmfoto: Handy QUER halten! Hochkant schneidet der Browser den Anfang der Adresse ab – quer ist die ganze Adresse zu sehen und ScamLight kann sie lesen.\n\nKostenlos, ohne Werbung, ohne Tracking – Download: https://scamlight.de\nQuellen & Infos auf GitHub: https://github.com/RubynVedder/scamlight-web\n\n🇬🇧 ScamLight warns you about fake shops – right on your phone. This video: 5 checks, red or green.\n• Protection on: ScamLight checks every address in the browser and warns instantly.\n• Check by screenshot: hold the phone SIDEWAYS! In portrait the browser cuts off the start of the address – sideways the full address is visible and ScamLight can read it.\nFree, no ads, no tracking – download: https://scamlight.de\nGitHub: https://github.com/RubynVedder/scamlight-web\n\nHinweis / Note: Aufgenommen im Android-Emulator. Die Fake-Shop-Seiten im Video sind harmlose Platzhalter, die echten Shops wurden nicht geöffnet. / Recorded in the Android emulator; fake-shop pages are harmless placeholders.\n\nMehr von mir / More: GitHub https://github.com/RubynVedder · X https://x.com/RubynVedder\n\n━━━━━━━━━━━━━━━━━━━━\n⬇ Direkter Download (kostenlos verfügbar)\n⬇ Direct download (free)\nhttps://github.com/RubynVedder/scamlight-web/releases/latest\nhttps://scamlight.de\n━━━━━━━━━━━━━━━━━━━━\n\nIdeen, Konzeptionen und Umsetzungen in Zusammenarbeit mit Richel Vedder.\nIdeas, concepts and implementations in collaboration with Richel Vedder.\n\n#FakeShop #Verbraucherschutz #Android #LokaleKI #RubynAI",
         "description_en": "ScamLight warns you about fake shops – right on your phone. This video: 5 checks, red or green.\n\nHow it works:\n• Protection on: ScamLight checks every address in the browser and warns instantly, before you enter anything.\n• Check by screenshot: hold the phone SIDEWAYS! In portrait the browser cuts off the start of the address – sideways the full address is visible and ScamLight can read it.\n\nFree, no ads, no tracking – download: https://scamlight.de\nSources & info on GitHub: https://github.com/RubynVedder/scamlight-web\n\nNote: recorded in the Android emulator. The fake-shop pages in the video are harmless placeholders; the real shops were not opened.\n\nMore: GitHub https://github.com/RubynVedder · X https://x.com/RubynVedder\n\n━━━━━━━━━━━━━━━━━━━━\n⬇ Direct download (free)\nhttps://github.com/RubynVedder/scamlight-web/releases/latest\nhttps://scamlight.de\n━━━━━━━━━━━━━━━━━━━━\n\nIdeas, concepts and implementations in collaboration with Richel Vedder.\n\n#FakeShop #Verbraucherschutz #Android #LokaleKI #RubynAI",
-        "upload_date": "20261206",
+        "upload_date": "20261225",
         "duration": 112,
         "duration_string": "1:52",
         "view_count": 23,
