@@ -126,7 +126,7 @@ window.RUBYN_DATA = {
         "stars": 0,
         "pushed_at": "2026-12-07T21:07:18Z",
         "html_url": "https://github.com/RubynVedder/skill-tree",
-        "homepage": "https://youtu.be/qwxWMPvUngY",
+        "homepage": "https://youtu.be/0uMAyur4w_4",
         "releases_url": "https://github.com/RubynVedder/skill-tree/releases"
       },
       {
@@ -479,13 +479,13 @@ window.RUBYN_DATA = {
         ]
       },
       {
-        "id": "qwxWMPvUngY",
+        "id": "0uMAyur4w_4",
         "title": "Skill Tree: Claude Code & opencode – alle 36 Skills einfach erklärt | PDF gratis (DE/EN)",
-        "url": "https://www.youtube.com/watch?v=qwxWMPvUngY",
-        "thumbnail": "https://i.ytimg.com/vi/qwxWMPvUngY/hqdefault.jpg",
+        "url": "https://www.youtube.com/watch?v=0uMAyur4w_4",
+        "thumbnail": "https://i.ytimg.com/vi/0uMAyur4w_4/hqdefault.jpg",
         "description": "📄 PDF gratis zum Download / free PDF: https://github.com/RubynVedder/skill-tree\n\nWas sind Skills – und wofür sind sie gut? In diesem Video erkläre ich alle 36 Skills von Claude Code und opencode: wie man sie aufruft, was sie bewirken, mit einfachen Beispielen.\n\n✓ Was ist ein Skill? Eine fertige Anleitung, die der KI-Agent lädt, wenn die Aufgabe passt.\n✓ 5 Beispiele: PDF, Code-Review, Tabelle, Video, Browser\n✓ Der Skill Tree: 8 Äste, 36 Skills – jeder mit Befehl und Wirkung\n\nEN: What are skills and what are they good for? All 36 skills of Claude Code and opencode explained – how to call them, what they do, with simple examples. Free PDF above.\n\nGitHub (Liste + PDF): https://github.com/RubynVedder/skill-tree\nAlle Projekte: https://github.com/RubynVedder\n━━━━━━━━━━━━━━━━━━━━\n⬇️ Direkter Download / Direct download (kostenlos / free):\nPDF Skill Tree: https://github.com/RubynVedder/skill-tree/raw/main/Skill-Tree-Liste.pdf\nWeitere Projekte / more projects: https://github.com/RubynVedder\n━━━━━━━━━━━━━━━━━━━━\n\nIdeen, Konzeptionen und Umsetzungen in Zusammenarbeit mit Richel Vedder.\nIdeas, concepts and implementations in collaboration with Richel Vedder.\n\n#ClaudeCode #opencode #KI #AI #Skills #Tutorial #LokaleKI #RubynAI",
         "description_en": "📄 Free PDF download: https://github.com/RubynVedder/skill-tree\n\nWhat are skills – and what are they good for? In this video I explain all 36 skills of Claude Code and opencode: how to call them, what they do, with simple examples.\n\n✓ What is a skill? A ready-made instruction the AI agent loads when the task fits.\n✓ 5 examples: PDF, code review, spreadsheet, video, browser\n✓ The Skill Tree: 8 branches, 36 skills – each with command and effect\n\nGitHub (list + PDF): https://github.com/RubynVedder/skill-tree\nAll projects: https://github.com/RubynVedder\n━━━━━━━━━━━━━━━━━━━━\n⬇️ Direct download (free):\nPDF Skill Tree: https://github.com/RubynVedder/skill-tree/raw/main/Skill-Tree-Liste.pdf\nMore projects: https://github.com/RubynVedder\n━━━━━━━━━━━━━━━━━━━━\n\nIdeas, concepts and implementations in collaboration with Richel Vedder.\n\n#ClaudeCode #opencode #KI #AI #Skills #Tutorial #LokaleKI #RubynAI",
-        "upload_date": "20261207",
+        "upload_date": "20261226",
         "duration": 436,
         "duration_string": "7:16",
         "view_count": 10,
